@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ios/Runner/Info.plist -->
+<!-- Tambahkan key-key berikut ke dalam dict utama Info.plist Anda -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <!-- ─── Izin Kamera ─────────────────────────── -->
+    <key>NSCameraUsageDescription</key>
+    <string>Aplikasi membutuhkan akses kamera untuk mengambil bukti foto laporan.</string>
+
+    <!-- ─── Izin Galeri (baca) ──────────────────── -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Aplikasi membutuhkan akses galeri untuk memilih foto bukti laporan.</string>
+
+    <!-- ─── Izin Galeri (tambah) ────────────────── -->
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Aplikasi membutuhkan izin untuk menyimpan foto ke galeri.</string>
+
+    <!-- ─── Izin Lokasi (saat digunakan) ────────── -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Aplikasi membutuhkan akses lokasi GPS untuk menyertakan koordinat pada laporan.</string>
+
+    <!-- ─── Izin Lokasi (selalu, opsional) ──────── -->
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>Aplikasi membutuhkan akses lokasi GPS untuk menyertakan koordinat pada laporan.</string>
+
+</dict>
+</plist>
+
